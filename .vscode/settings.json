@@ -1,0 +1,7 @@
+{
+  "python.defaultInterpreterPath": "d:/student analyser/.venv/Scripts/python.exe",
+  "code-runner.executorMap": {
+    "python": "& \"d:/student analyser/.venv/Scripts/python.exe\" -u"
+  },
+  "code-runner.runInTerminal": true
+}
